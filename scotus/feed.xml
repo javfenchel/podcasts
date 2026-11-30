@@ -5,7 +5,7 @@
 <link>https://javfenchel.github.io/podcasts/scotus/</link>
 <description>Pre-argument briefs and decision notes for the Supreme Court cases I&#x27;m following, generated from my scotus-pull tracker and read by a neural voice.</description>
 <language>en-us</language>
-<lastBuildDate>Sun, 29 Nov 2026 17:00:00 -0600</lastBuildDate>
+<lastBuildDate>Mon, 30 Nov 2026 17:00:00 -0600</lastBuildDate>
 <atom:link href="https://javfenchel.github.io/podcasts/scotus/feed.xml" rel="self" type="application/rss+xml"/>
 <itunes:author>Jeff Fenchel</itunes:author>
 <itunes:summary>Pre-argument briefs and decision notes for the Supreme Court cases I&#x27;m following, generated from my scotus-pull tracker and read by a neural voice.</itunes:summary>
@@ -14,6 +14,16 @@
 <itunes:type>episodic</itunes:type>
 <itunes:image href="https://javfenchel.github.io/podcasts/scotus/cover.png"/>
 <image><url>https://javfenchel.github.io/podcasts/scotus/cover.png</url><title>SCOTUS Prep</title><link>https://javfenchel.github.io/podcasts/scotus/</link></image>
+<item>
+<title>12/1/26 – Prep: Jouppi v. Alaska</title>
+<description>In April 2012 troopers with a search warrant stopped Jouppi before takeoff from Fairbanks to Beaver, a roadless village of about 48 that bans importing alcohol, and found 72 beers in a passenger&#x27;s groceries, one six-pack visible in a plastic bag. A jury convicted Jouppi and KenAir of knowingly transporting alcohol into a dry village, a class A misdemeanor with a $10,000 maximum fine; after suspensions he got three days and a $1,500 fine, as did the passenger on a guilty plea. Since 2004 Alaska has mandated forfeiture of any aircraft used in the offense, while cars and boats face mandatory forfeiture only for repeat or aggravated offenders. The trial court found Jouppi willfully blind to the visible six-pack and held the forfeiture excessive; the Court of Appeals ordered more fact-finding. The Alaska Supreme Court upheld forfeiture outright: applying four Bajakajian factors, it found the offense more serious than Bajakajian&#x27;s, placed Jouppi &quot;clearly within&quot; the targeted class, earning the legislature &quot;some deference&quot;, noted the plane was &quot;only&quot; 9.5 times the maximum fine, and held that in rural Alaska &quot;the illegal importation of even a six-pack of beer causes grave societal harm.&quot; His knowledge of all 72 beers and any pattern of conduct were immaterial, and his livelihood claim failed because he was &quot;pretty much retired&quot; and owned a second plane.</description>
+<itunes:image href="https://javfenchel.github.io/podcasts/scotus/episodes/2026-12-01_25-246_jouppi-v-alaska.png"/>
+<enclosure url="https://javfenchel.github.io/podcasts/scotus/episodes/2026-12-01_25-246_jouppi-v-alaska.mp3" length="5628384" type="audio/mpeg"/>
+<guid isPermaLink="false">https://javfenchel.github.io/podcasts/scotus/episodes/2026-12-01_25-246_jouppi-v-alaska.mp3</guid>
+<pubDate>Mon, 30 Nov 2026 17:00:00 -0600</pubDate>
+<itunes:duration>0:15:38</itunes:duration>
+<itunes:episodeType>full</itunes:episodeType>
+</item>
 <item>
 <title>11/30/26 – Prep: Crowther v. Board of Regents of the University System of Georgia</title>
 <description>Joseph complained for years that Georgia Tech gave her program fewer resources than the men&#x27;s team, filed an internal discrimination complaint in February 2019, and was fired weeks later after an investigation the school says found mistreatment of players. Crowther was suspended in 2020 after a Title Nine investigation found he had sexually harassed students and was then not renewed; he alleges the process was biased against him as a man. Joseph&#x27;s Title Nine discrimination claims were dismissed as precluded by Title Seven, and her Title Seven and retaliation claims later lost on summary judgment; Crowther, who sued only under Title Nine, survived a motion to dismiss, and the preclusion question was certified for appeal. The Eleventh Circuit went further, holding that Title Nine&#x27;s implied right of action does not reach employment discrimination at all: courts may not stretch an implied right to &quot;more people or more situations&quot; without unambiguous congressional intent, Cannon and Jackson protected students and those who report discrimination against them, North Haven concerned only fund termination, and it was &quot;dubious&quot; that recipients knowingly accepted damages liability for claims Title Seven already governs.</description>
