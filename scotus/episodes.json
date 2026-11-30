@@ -314,5 +314,97 @@
     "image": "episodes/2026-11-10_25-966_dol-v-sun-valley-orchards.png",
     "art_label": "Labor v. Sun Valley · Nov 10",
     "art_version": 2
+  },
+  "2026-11-30_25-183_crowther-v-board-of-regents": {
+    "file": "2026-11-30_25-183_crowther-v-board-of-regents.mp3",
+    "title": "11/30/26 – Prep: Crowther v. Board of Regents of the University System of Georgia",
+    "description": "Joseph complained for years that Georgia Tech gave her program fewer resources than the men's team, filed an internal discrimination complaint in February 2019, and was fired weeks later after an investigation the school says found mistreatment of players. Crowther was suspended in 2020 after a Title Nine investigation found he had sexually harassed students and was then not renewed; he alleges the process was biased against him as a man. Joseph's Title Nine discrimination claims were dismissed as precluded by Title Seven, and her Title Seven and retaliation claims later lost on summary judgment; Crowther, who sued only under Title Nine, survived a motion to dismiss, and the preclusion question was certified for appeal. The Eleventh Circuit went further, holding that Title Nine's implied right of action does not reach employment discrimination at all: courts may not stretch an implied right to \"more people or more situations\" without unambiguous congressional intent, Cannon and Jackson protected students and those who report discrimination against them, North Haven concerned only fund termination, and it was \"dubious\" that recipients knowingly accepted damages liability for claims Title Seven already governs.",
+    "kind": "prep",
+    "link": "",
+    "guid": "https://javfenchel.github.io/podcasts/scotus/episodes/2026-11-30_25-183_crowther-v-board-of-regents.mp3",
+    "rendered": "2026-11-30T19:16:57+00:00",
+    "pubDate": "2026-11-29T17:00-06:00",
+    "release": "2026-11-29T17:00-06:00",
+    "duration": 892.056,
+    "bytes": 5352336,
+    "voice": "en-CA-LiamNeural",
+    "voices": [
+      "en-CA-LiamNeural",
+      "en-GB-SoniaNeural",
+      "en-GB-LibbyNeural"
+    ],
+    "rate": "+15%",
+    "image": "episodes/2026-11-30_25-183_crowther-v-board-of-regents.png",
+    "art_label": "Crowther v. Board of Regents · Nov 30",
+    "art_version": 2
+  },
+  "2026-11-30_25-842_wassily-v-blanche": {
+    "file": "2026-11-30_25-842_wassily-v-blanche.mp3",
+    "title": "11/30/26 – Prep: Wassily v. Blanche",
+    "description": "Section 1159 b, from the Refugee Act of 1980, lets the Secretary of Homeland Security or the Attorney General adjust \"the status of any alien granted asylum\" to permanent residence if the alien has been present a year \"after being granted asylum,\" \"continues to be a refugee,\" has not resettled abroad, and is admissible or receives a section 1159 c waiver for humanitarian, family-unity, or public-interest reasons. The 1980 statute allowed asylum to be terminated only if the asylee stopped being a refugee; IIRIRA, from 1996, added grounds, including a particularly serious crime, without amending section 1159 b. An immigration judge terminated Wassily's asylum over a 2004 stalking conviction but in 2019 found him still eligible, granted a waiver in an \"extremely close case,\" and adjusted his status; the BIA vacated under its intervening, divided Matter of T-C-A-, from 2022. Velasquez Arreaga's adjustment application was pretermitted after his asylum was terminated over drunk-driving convictions. The Second Circuit majority held that an applicant must \"presently be granted asylum,\" relying on \"status\" as a present legal condition, section 1158 c's use of \"granted asylum\" for existing protection, and a 1990 note letting certain pre-1990 asylees adjust \"regardless of whether or not such asylum has been terminated.\" Judge Robinson, dissenting, read \"any alien granted asylum\" as past and expansive, noted that section 1159 states continuing conditions three times, and called it \"incongruous\" that eligibility turns on which ruling comes first.",
+    "kind": "prep",
+    "link": "",
+    "guid": "https://javfenchel.github.io/podcasts/scotus/episodes/2026-11-30_25-842_wassily-v-blanche.mp3",
+    "rendered": "2026-11-30T19:16:57+00:00",
+    "pubDate": "2026-11-29T17:00-06:00",
+    "release": "2026-11-29T17:00-06:00",
+    "duration": 920.976,
+    "bytes": 5525856,
+    "voice": "en-CA-LiamNeural",
+    "voices": [
+      "en-CA-LiamNeural",
+      "en-GB-SoniaNeural",
+      "en-GB-LibbyNeural"
+    ],
+    "rate": "+15%",
+    "image": "episodes/2026-11-30_25-842_wassily-v-blanche.png",
+    "art_label": "Wassily v. Blanche · Nov 30",
+    "art_version": 2
+  },
+  "2026-12-01_25-246_jouppi-v-alaska": {
+    "file": "2026-12-01_25-246_jouppi-v-alaska.mp3",
+    "title": "12/1/26 – Prep: Jouppi v. Alaska",
+    "description": "In April 2012 troopers with a search warrant stopped Jouppi before takeoff from Fairbanks to Beaver, a roadless village of about 48 that bans importing alcohol, and found 72 beers in a passenger's groceries, one six-pack visible in a plastic bag. A jury convicted Jouppi and KenAir of knowingly transporting alcohol into a dry village, a class A misdemeanor with a $10,000 maximum fine; after suspensions he got three days and a $1,500 fine, as did the passenger on a guilty plea. Since 2004 Alaska has mandated forfeiture of any aircraft used in the offense, while cars and boats face mandatory forfeiture only for repeat or aggravated offenders. The trial court found Jouppi willfully blind to the visible six-pack and held the forfeiture excessive; the Court of Appeals ordered more fact-finding. The Alaska Supreme Court upheld forfeiture outright: applying four Bajakajian factors, it found the offense more serious than Bajakajian's, placed Jouppi \"clearly within\" the targeted class, earning the legislature \"some deference\", noted the plane was \"only\" 9.5 times the maximum fine, and held that in rural Alaska \"the illegal importation of even a six-pack of beer causes grave societal harm.\" His knowledge of all 72 beers and any pattern of conduct were immaterial, and his livelihood claim failed because he was \"pretty much retired\" and owned a second plane.",
+    "kind": "prep",
+    "link": "",
+    "guid": "https://javfenchel.github.io/podcasts/scotus/episodes/2026-12-01_25-246_jouppi-v-alaska.mp3",
+    "rendered": "2026-11-30T19:16:57+00:00",
+    "pubDate": "2026-11-30T17:00-06:00",
+    "release": "2026-11-30T17:00-06:00",
+    "duration": 938.064,
+    "bytes": 5628384,
+    "voice": "en-CA-LiamNeural",
+    "voices": [
+      "en-CA-LiamNeural",
+      "en-GB-SoniaNeural",
+      "en-GB-LibbyNeural"
+    ],
+    "rate": "+15%",
+    "image": "episodes/2026-12-01_25-246_jouppi-v-alaska.png",
+    "art_label": "Jouppi v. Alaska · Dec 1",
+    "art_version": 2
+  },
+  "2026-12-02_25-238_khaya-v-cook-county": {
+    "file": "2026-12-02_25-238_khaya-v-cook-county.mp3",
+    "title": "12/2/26 – Prep: Khaya v. Cook County (consol. Grant v. Higgins)",
+    "description": "Cook County has banned \"assault weapons\" since 1993, now the Blair Holt Assault Weapons Ban: some 125 named rifles, including the AR-15 and AK-47, plus any semiautomatic rifle that can take a magazine of more than ten rounds and has one listed feature, such as a pistol grip, folding or telescoping stock, barrel shroud or muzzle brake. Connecticut expanded its preexisting ban within months of the 2012 Sandy Hook shooting, adding the AR-15 by name and a one-feature test for semiautomatic centerfire rifles with detachable magazines; pre-ban owners may keep registered rifles under certificates of possession. Both also cap magazines at ten rounds, which is not challenged. The Cook County plaintiffs sued in 2021 conceding that Seventh Circuit precedent, Friedman, Wilson, foreclosed relief; after Bruen the court ordered discovery, the County retained experts and the plaintiffs did not, and the court granted the County summary judgment under circuit precedent including Bevis versus City of Naperville. The Seventh Circuit affirmed in a brief order: Bevis puts the burden on challengers to show at the plain-text step that the rifles are protected \"Arms\" rather than military-grade weapons, the plaintiffs offered no compelling reason to overrule it, and their failure to build a record \"dooms\" the challenge.",
+    "kind": "prep",
+    "link": "",
+    "guid": "https://javfenchel.github.io/podcasts/scotus/episodes/2026-12-02_25-238_khaya-v-cook-county.mp3",
+    "rendered": "2026-11-30T19:16:57+00:00",
+    "pubDate": "2026-12-01T17:00-06:00",
+    "release": "2026-12-01T17:00-06:00",
+    "duration": 1080.2640000000001,
+    "bytes": 6481584,
+    "voice": "en-CA-LiamNeural",
+    "voices": [
+      "en-CA-LiamNeural",
+      "en-GB-SoniaNeural",
+      "en-GB-LibbyNeural"
+    ],
+    "rate": "+15%",
+    "image": "episodes/2026-12-02_25-238_khaya-v-cook-county.png",
+    "art_label": "Khaya v. Cook County · Dec 2",
+    "art_version": 2
   }
 }
