@@ -406,5 +406,97 @@
     "image": "episodes/2026-12-02_25-238_khaya-v-cook-county.png",
     "art_label": "Khaya v. Cook County · Dec 2",
     "art_version": 2
+  },
+  "2026-12-07_25-840_intl-partners-v-ferguson": {
+    "file": "2026-12-07_25-840_intl-partners-v-ferguson.mp3",
+    "title": "12/7/26 – Prep: International Partners for Ethical Care, Inc. v. Ferguson",
+    "description": "Washington has long required a licensed youth shelter that takes in a runaway to notify the parents within 72 hours unless \"compelling reasons,\" such as a risk of abuse, exist, in which case it contacts the Department of Children, Youth, and Families. The 2023 amendments add a minor's \"seeking or receiving protected health care services,\" including gender-affirming treatment, to those reasons; the Department must then try in good faith to notify the parents and must offer reconciliation services and behavioral-health referrals, and a minor may stay up to 90 days if the parents cannot be reached or do not ask for the child's return. None of petitioners' children has gone to a shelter, but they allege the laws have changed how they parent, 1A hesitates to discipline; 2A and 2B avoid discussing gender, and that 5C once ran away. The Ninth Circuit held those present harms \"self-inflicted\" under Clapper, traced the information harms to schools or unchallenged records laws, and held that future harm depended on a chain of contingencies, a minor child runs away to a licensed shelter while seeking gender-affirming care and is taken in, that \"some day\" allegations could not make imminent under Lujan. Judge VanDyke's dissent from denial of rehearing said the panel narrowed the parental right and split with the Fifth Circuit; Judge Tung's said the parents, as the laws' objects, alleged a substantial risk of harm.",
+    "kind": "prep",
+    "link": "",
+    "guid": "https://javfenchel.github.io/podcasts/scotus/episodes/2026-12-07_25-840_intl-partners-v-ferguson.mp3",
+    "rendered": "2026-12-07T23:54:28+00:00",
+    "pubDate": "2026-12-06T17:00-06:00",
+    "release": "2026-12-06T17:00-06:00",
+    "duration": 906.8879999999999,
+    "bytes": 5441328,
+    "voice": "en-CA-LiamNeural",
+    "voices": [
+      "en-CA-LiamNeural",
+      "en-GB-SoniaNeural",
+      "en-GB-LibbyNeural"
+    ],
+    "rate": "+15%",
+    "image": "episodes/2026-12-07_25-840_intl-partners-v-ferguson.png",
+    "art_label": "International v. Ferguson · Dec 7",
+    "art_version": 2
+  },
+  "2026-12-08_25-1017_rnc-v-mi-familia-vota": {
+    "file": "2026-12-08_25-1017_rnc-v-mi-familia-vota.mp3",
+    "title": "12/8/26 – Prep: Republican National Committee v. Mi Familia Vota",
+    "description": "Arizona has demanded documentary proof of citizenship, D P O C, since 2004. After Inter Tribal Council, from 2013, barred demanding it with the federal mail form, Arizona registered unverified federal-form applicants as \"federal-only\" voters, and a 2018 consent decree in LULAC versus Reagan, entered by the then-Secretary of State and Maricopa County Recorder without any finding of a federal violation, required the same for state-form applicants. In 2022 the Legislature required officials to reject state forms lacking D P O C, H.B. 2492, and to check registrants against SAVE and other databases and cancel those \"confirmed\" as noncitizens after 35 days' notice, with no pre-election cutoff, H.B. 2243. The Ninth Circuit upheld injunctions against both. The decree, it held, is a final judgment binding \"Arizona election officials\" that a legislature cannot nullify; alternatively, D P O C is not \"necessary\" under Section 9 because the word means \"essential\" and the form's citizenship checkbox already supplies an attestation, and it makes the state form not \"equivalent\", virtually identical, to the federal form under Section 7. \"Any program\" in the 90-day provision is expansive, so database-driven cancellations must stop 90 days out, though individualized removals may continue. Judge Bumatay's dissent said Inter Tribal Council approved this rule, a decree resting on \"consent alone\" cannot bind the Legislature, and \"ineligible voters\" means registrants who were once eligible.",
+    "kind": "prep",
+    "link": "",
+    "guid": "https://javfenchel.github.io/podcasts/scotus/episodes/2026-12-08_25-1017_rnc-v-mi-familia-vota.mp3",
+    "rendered": "2026-12-07T23:54:28+00:00",
+    "pubDate": "2026-12-07T17:00-06:00",
+    "release": "2026-12-07T17:00-06:00",
+    "duration": 997.152,
+    "bytes": 5982912,
+    "voice": "en-CA-LiamNeural",
+    "voices": [
+      "en-CA-LiamNeural",
+      "en-GB-SoniaNeural",
+      "en-GB-LibbyNeural"
+    ],
+    "rate": "+15%",
+    "image": "episodes/2026-12-08_25-1017_rnc-v-mi-familia-vota.png",
+    "art_label": "Republican v. Mi Familia · Dec 8",
+    "art_version": 2
+  },
+  "2026-12-09_25-965_grand-v-university-heights": {
+    "file": "2026-12-09_25-965_grand-v-university-heights.mp3",
+    "title": "12/9/26 – Prep: Grand v. City of University Heights, Ohio",
+    "description": "In January 2021 Grand emailed about a dozen acquaintances inviting them to the \"inauguration of the Shomayah Tefilah Beis Hakeneset\" at his home. A neighbor forwarded it to Mayor Brennan, and Law Director McConville quickly sent a cease-and-desist letter citing the zoning bar on use of the house as \"a place of religious assembly and/or in operation of a shul or synagogue,\" warning of code citations and pointing him to a special-use permit. Grand canceled the gathering, applied and paid $400, and faced neighbor opposition at a three-hour \"quasi-judicial\" hearing that tabled the application; he then withdrew it, saying he did not \"wish to operate a house of worship,\" and at the next meeting the Mayor said the order \"remains in effect\" and invited residents to report violations. Police drive-bys and a home inspection followed. Grand sued in 2022, and in discovery the City conceded that small home prayer gatherings need no permit. Judge Sutton's panel affirmed the ripeness dismissal: land-use claims need \"a concrete and final decision\" from the body that administers the code, which the Law Director and Mayor are not; the letter \"is not an enforcement action\"; futility failed; and Grand, who convened at least one minyan afterward, was \"the author of any chilling effect\" because \"any gate to relief is locked from within.\" Facial claims escape finality, but Grand forfeited them.",
+    "kind": "prep",
+    "link": "",
+    "guid": "https://javfenchel.github.io/podcasts/scotus/episodes/2026-12-09_25-965_grand-v-university-heights.mp3",
+    "rendered": "2026-12-07T23:54:28+00:00",
+    "pubDate": "2026-12-08T17:00-06:00",
+    "release": "2026-12-08T17:00-06:00",
+    "duration": 900.9839999999999,
+    "bytes": 5405904,
+    "voice": "en-CA-LiamNeural",
+    "voices": [
+      "en-CA-LiamNeural",
+      "en-GB-SoniaNeural",
+      "en-GB-LibbyNeural"
+    ],
+    "rate": "+15%",
+    "image": "episodes/2026-12-09_25-965_grand-v-university-heights.png",
+    "art_label": "Grand v. City of University · Dec 9",
+    "art_version": 2
+  },
+  "2026-12-09_26-426_dhs-v-dvd": {
+    "file": "2026-12-09_26-426_dhs-v-dvd.mp3",
+    "title": "12/9/26 – Prep: Department of Homeland Security v. D. V. D.",
+    "description": "Three of the four named respondents hold protection from return to their home countries; O.C.G. a gay Guatemalan granted withholding in February 2025, was removed to Mexico two days later and sent on to Guatemala. They sued in March 2025, and DHS then issued the Guidance, March 30, reaffirmed July 9: if the State Department credits a country's assurance that no deportee will be persecuted or tortured, removal proceeds without more; otherwise DHS names the destination, does not ask about fear, generally waits 24 hours, six if exigent, and refers anyone who volunteers a fear to a USCIS screening under a more-likely-than-not standard. After this Court stayed his April 2025 classwide preliminary injunction, Judge Murphy's February 2026 final judgment declared a right to \"meaningful notice\" and a \"meaningful opportunity\" to raise country-specific claims and vacated the Guidance. The First Circuit affirmed: section 1252 g covers only AADC's three discrete actions, and removal to a country absent from the order is not \"execution\" of it; section 1252 b 9 reaches only challenges to removal orders, decisions to seek removal, or removability; section 1252 a 4 and FARRA section 2242 d do not apply because the claims arise under the APA; section 1231 b 3, and FARRA and Convention Against Torture read through constitutional avoidance, implicitly require notice and a meaningful opportunity, it did not reach due process; and circuit precedent, Brito versus Garland, allows classwide declarations, with the same logic covering vacatur.",
+    "kind": "prep",
+    "link": "",
+    "guid": "https://javfenchel.github.io/podcasts/scotus/episodes/2026-12-09_26-426_dhs-v-dvd.mp3",
+    "rendered": "2026-12-07T23:54:28+00:00",
+    "pubDate": "2026-12-08T17:00-06:00",
+    "release": "2026-12-08T17:00-06:00",
+    "duration": 944.304,
+    "bytes": 5665824,
+    "voice": "en-CA-LiamNeural",
+    "voices": [
+      "en-CA-LiamNeural",
+      "en-GB-SoniaNeural",
+      "en-GB-LibbyNeural"
+    ],
+    "rate": "+15%",
+    "image": "episodes/2026-12-09_26-426_dhs-v-dvd.png",
+    "art_label": "Homeland Security v. D. V. · Dec 9",
+    "art_version": 2
   }
 }

@@ -5,7 +5,7 @@
 <link>https://javfenchel.github.io/podcasts/scotus/</link>
 <description>Pre-argument briefs and decision notes for the Supreme Court cases I&#x27;m following, generated from my scotus-pull tracker and read by a neural voice.</description>
 <language>en-us</language>
-<lastBuildDate>Tue, 01 Dec 2026 17:00:00 -0600</lastBuildDate>
+<lastBuildDate>Mon, 07 Dec 2026 17:00:00 -0600</lastBuildDate>
 <atom:link href="https://javfenchel.github.io/podcasts/scotus/feed.xml" rel="self" type="application/rss+xml"/>
 <itunes:author>Jeff Fenchel</itunes:author>
 <itunes:summary>Pre-argument briefs and decision notes for the Supreme Court cases I&#x27;m following, generated from my scotus-pull tracker and read by a neural voice.</itunes:summary>
@@ -14,6 +14,26 @@
 <itunes:type>episodic</itunes:type>
 <itunes:image href="https://javfenchel.github.io/podcasts/scotus/cover.png"/>
 <image><url>https://javfenchel.github.io/podcasts/scotus/cover.png</url><title>SCOTUS Prep</title><link>https://javfenchel.github.io/podcasts/scotus/</link></image>
+<item>
+<title>12/8/26 – Prep: Republican National Committee v. Mi Familia Vota</title>
+<description>Arizona has demanded documentary proof of citizenship, D P O C, since 2004. After Inter Tribal Council, from 2013, barred demanding it with the federal mail form, Arizona registered unverified federal-form applicants as &quot;federal-only&quot; voters, and a 2018 consent decree in LULAC versus Reagan, entered by the then-Secretary of State and Maricopa County Recorder without any finding of a federal violation, required the same for state-form applicants. In 2022 the Legislature required officials to reject state forms lacking D P O C, H.B. 2492, and to check registrants against SAVE and other databases and cancel those &quot;confirmed&quot; as noncitizens after 35 days&#x27; notice, with no pre-election cutoff, H.B. 2243. The Ninth Circuit upheld injunctions against both. The decree, it held, is a final judgment binding &quot;Arizona election officials&quot; that a legislature cannot nullify; alternatively, D P O C is not &quot;necessary&quot; under Section 9 because the word means &quot;essential&quot; and the form&#x27;s citizenship checkbox already supplies an attestation, and it makes the state form not &quot;equivalent&quot;, virtually identical, to the federal form under Section 7. &quot;Any program&quot; in the 90-day provision is expansive, so database-driven cancellations must stop 90 days out, though individualized removals may continue. Judge Bumatay&#x27;s dissent said Inter Tribal Council approved this rule, a decree resting on &quot;consent alone&quot; cannot bind the Legislature, and &quot;ineligible voters&quot; means registrants who were once eligible.</description>
+<itunes:image href="https://javfenchel.github.io/podcasts/scotus/episodes/2026-12-08_25-1017_rnc-v-mi-familia-vota.png"/>
+<enclosure url="https://javfenchel.github.io/podcasts/scotus/episodes/2026-12-08_25-1017_rnc-v-mi-familia-vota.mp3" length="5982912" type="audio/mpeg"/>
+<guid isPermaLink="false">https://javfenchel.github.io/podcasts/scotus/episodes/2026-12-08_25-1017_rnc-v-mi-familia-vota.mp3</guid>
+<pubDate>Mon, 07 Dec 2026 17:00:00 -0600</pubDate>
+<itunes:duration>0:16:37</itunes:duration>
+<itunes:episodeType>full</itunes:episodeType>
+</item>
+<item>
+<title>12/7/26 – Prep: International Partners for Ethical Care, Inc. v. Ferguson</title>
+<description>Washington has long required a licensed youth shelter that takes in a runaway to notify the parents within 72 hours unless &quot;compelling reasons,&quot; such as a risk of abuse, exist, in which case it contacts the Department of Children, Youth, and Families. The 2023 amendments add a minor&#x27;s &quot;seeking or receiving protected health care services,&quot; including gender-affirming treatment, to those reasons; the Department must then try in good faith to notify the parents and must offer reconciliation services and behavioral-health referrals, and a minor may stay up to 90 days if the parents cannot be reached or do not ask for the child&#x27;s return. None of petitioners&#x27; children has gone to a shelter, but they allege the laws have changed how they parent, 1A hesitates to discipline; 2A and 2B avoid discussing gender, and that 5C once ran away. The Ninth Circuit held those present harms &quot;self-inflicted&quot; under Clapper, traced the information harms to schools or unchallenged records laws, and held that future harm depended on a chain of contingencies, a minor child runs away to a licensed shelter while seeking gender-affirming care and is taken in, that &quot;some day&quot; allegations could not make imminent under Lujan. Judge VanDyke&#x27;s dissent from denial of rehearing said the panel narrowed the parental right and split with the Fifth Circuit; Judge Tung&#x27;s said the parents, as the laws&#x27; objects, alleged a substantial risk of harm.</description>
+<itunes:image href="https://javfenchel.github.io/podcasts/scotus/episodes/2026-12-07_25-840_intl-partners-v-ferguson.png"/>
+<enclosure url="https://javfenchel.github.io/podcasts/scotus/episodes/2026-12-07_25-840_intl-partners-v-ferguson.mp3" length="5441328" type="audio/mpeg"/>
+<guid isPermaLink="false">https://javfenchel.github.io/podcasts/scotus/episodes/2026-12-07_25-840_intl-partners-v-ferguson.mp3</guid>
+<pubDate>Sun, 06 Dec 2026 17:00:00 -0600</pubDate>
+<itunes:duration>0:15:07</itunes:duration>
+<itunes:episodeType>full</itunes:episodeType>
+</item>
 <item>
 <title>12/2/26 – Prep: Khaya v. Cook County (consol. Grant v. Higgins)</title>
 <description>Cook County has banned &quot;assault weapons&quot; since 1993, now the Blair Holt Assault Weapons Ban: some 125 named rifles, including the AR-15 and AK-47, plus any semiautomatic rifle that can take a magazine of more than ten rounds and has one listed feature, such as a pistol grip, folding or telescoping stock, barrel shroud or muzzle brake. Connecticut expanded its preexisting ban within months of the 2012 Sandy Hook shooting, adding the AR-15 by name and a one-feature test for semiautomatic centerfire rifles with detachable magazines; pre-ban owners may keep registered rifles under certificates of possession. Both also cap magazines at ten rounds, which is not challenged. The Cook County plaintiffs sued in 2021 conceding that Seventh Circuit precedent, Friedman, Wilson, foreclosed relief; after Bruen the court ordered discovery, the County retained experts and the plaintiffs did not, and the court granted the County summary judgment under circuit precedent including Bevis versus City of Naperville. The Seventh Circuit affirmed in a brief order: Bevis puts the burden on challengers to show at the plain-text step that the rifles are protected &quot;Arms&quot; rather than military-grade weapons, the plaintiffs offered no compelling reason to overrule it, and their failure to build a record &quot;dooms&quot; the challenge.</description>
