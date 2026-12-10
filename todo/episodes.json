@@ -1,23 +1,4 @@
 {
-  "2026-12-03": {
-    "file": "2026-12-03.mp3",
-    "title": "12/3/26 – To-do brief",
-    "description": "Your list is clear.",
-    "kind": "brief",
-    "link": "",
-    "guid": "https://javfenchel.github.io/podcasts/todo/episodes/2026-12-03.mp3#2026-12-03T18:01:10+00:00",
-    "rendered": "2026-12-03T18:01:10+00:00",
-    "pubDate": "2026-12-03T18:01:10+00:00",
-    "release": null,
-    "duration": 6.096,
-    "bytes": 36576,
-    "voice": "en-GB-LibbyNeural",
-    "voices": [
-      "en-GB-LibbyNeural",
-      "en-GB-SoniaNeural"
-    ],
-    "rate": "+15%"
-  },
   "2026-12-04": {
     "file": "2026-12-04.mp3",
     "title": "12/4/26 – To-do brief",
@@ -122,6 +103,25 @@
     "guid": "https://javfenchel.github.io/podcasts/todo/episodes/2026-12-09.mp3#2026-12-09T18:00:53+00:00",
     "rendered": "2026-12-09T18:00:53+00:00",
     "pubDate": "2026-12-09T18:00:53+00:00",
+    "release": null,
+    "duration": 6.144,
+    "bytes": 36864,
+    "voice": "en-GB-LibbyNeural",
+    "voices": [
+      "en-GB-LibbyNeural",
+      "en-GB-SoniaNeural"
+    ],
+    "rate": "+15%"
+  },
+  "2026-12-10": {
+    "file": "2026-12-10.mp3",
+    "title": "12/10/26 – To-do brief",
+    "description": "Your list is clear.",
+    "kind": "brief",
+    "link": "",
+    "guid": "https://javfenchel.github.io/podcasts/todo/episodes/2026-12-10.mp3#2026-12-10T18:01:18+00:00",
+    "rendered": "2026-12-10T18:01:18+00:00",
+    "pubDate": "2026-12-10T18:01:18+00:00",
     "release": null,
     "duration": 6.144,
     "bytes": 36864,
